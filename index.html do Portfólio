@@ -1,0 +1,75 @@
+// * index.html Portfólio *//
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio de Guilherme Alexandre Martins Amaral</title>
+
+<link rel="stylesheet" href="myStyle.css">
+<script src="scripts.js"></script>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Portfólio de Guilherme Alexandre Martins Amaral</h1>
+  <nav>
+    <a href="#">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Olá, eu sou <span>o dev Guilherme</span></h2>
+    <p>Desenvolvedor | Designer | Freelancer</p>
+    <a href="#projetos" class="btn">Ver Projetos</a>
+  </div>
+</section>
+
+<section id="sobre">
+  <h2>Sobre mim</h2>
+  <p>Escreva aqui um resumo profissional sobre você, suas habilidades e experiências.</p>
+</section>
+
+<section id="projetos">
+  <h2>Projetos</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Projeto 1</h3>
+      <p>Descrição do projeto.</p>
+    </div>
+
+    <div class="card">
+      <h3>Projeto 2</h3>
+      <p>Descrição do projeto.</p>
+    </div>
+
+    <div class="card">
+      <h3>Projeto 3</h3>
+      <p>Descrição do projeto.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contact">
+  <h2>Contato</h2>
+  <form onsubmit="enviarMensagem(event)">
+    <input type="text" placeholder="Seu nome" required>
+    <input type="email" placeholder="Seu email" required>
+    <textarea rows="5" placeholder="Mensagem" required></textarea>
+    <button class="btn">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 - Guilherme Alexandre Martins Amaral</p>
+</footer>
+
+</body>
+</html>
